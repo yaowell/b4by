@@ -1,23 +1,5 @@
 Package: cn.yttxcs.bidl
 Version: 1.1.1
-Architecture: iphoneos-arm
-Maintainer: 他是个疯子 <409774743@qq.com>
-Installed-Size: 19549
-Depends: mobilesubstrate, firmware (>= 5.0)
-Filename: ./debs/BiliDownloader「哔哩哔哩视频导出」.1.1.1有根.deb
-Size: 6434316
-MD5sum: 357dee4d99c3de989e1a9e50d621b1dd
-SHA1: c3ed1e300de449b78ef807c27169472b5117caa8
-SHA256: bb6835a399a87d45d8b8540f6d80eaa8aee0452d4bff35b7f201bfc32c1b35b9
-Section: 插件
-Description: 在bilibili应用程序上下载并导出任何视频。
-Author: LNSSPsd  <409774743@qq.com>
-Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
-Name: BiliDownloader「哔哩哔哩视频导出」
-Sponsor: 幺筒源<409774743@qq.com>
-
-Package: cn.yttxcs.bidl
-Version: 1.1.1
 Architecture: iphoneos-arm64
 Maintainer: 他是个疯子 <409774743@qq.com>
 Installed-Size: 19549
@@ -27,6 +9,24 @@ Size: 6335396
 MD5sum: 957bc40a8d04b6d48106fb724c3b4ff4
 SHA1: c104ef9ec605245b9a2281c56ff490d2884dccc1
 SHA256: 6e728760694573e38fc1d74f280c4859a38878e943cefeedf3e6d450e9c59ca9
+Section: 插件
+Description: 在bilibili应用程序上下载并导出任何视频。
+Author: LNSSPsd  <409774743@qq.com>
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Name: BiliDownloader「哔哩哔哩视频导出」
+Sponsor: 幺筒源<409774743@qq.com>
+
+Package: cn.yttxcs.bidl
+Version: 1.1.1
+Architecture: iphoneos-arm
+Maintainer: 他是个疯子 <409774743@qq.com>
+Installed-Size: 19549
+Depends: mobilesubstrate, firmware (>= 5.0)
+Filename: ./debs/BiliDownloader「哔哩哔哩视频导出」.1.1.1有根.deb
+Size: 6434316
+MD5sum: 357dee4d99c3de989e1a9e50d621b1dd
+SHA1: c3ed1e300de449b78ef807c27169472b5117caa8
+SHA256: bb6835a399a87d45d8b8540f6d80eaa8aee0452d4bff35b7f201bfc32c1b35b9
 Section: 插件
 Description: 在bilibili应用程序上下载并导出任何视频。
 Author: LNSSPsd  <409774743@qq.com>
@@ -190,23 +190,6 @@ Name: SilentNotifs
 
 Package: com.iosdump.appdata
 Version: 2.7.5
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/AppData-2.7.5.deb
-Size: 2093766
-MD5sum: 576344a3f94d6650342d042c8bf6c584
-SHA1: 811233fdf24dc89771b648eb82d5309c221e6904
-SHA256: d9313782b70d28a01911e924d44d2d7995f8e04015543d6b6cc78c6d1af5053b
-Section: Tweaks
-Description: 在主屏幕查看应用数据与管理应用
-Author: iosdump
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 2.7.5
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Pre-Depends: rootless-compat(>= 0.9)
@@ -221,6 +204,23 @@ Section: Tweaks
 Description: 在主屏幕查看应用数据与管理应用
 Author: iosdump
 Icon: https://huayuarc.github.io/icon/AppData.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 2.7.5
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/AppData-2.7.5.deb
+Size: 2093766
+MD5sum: 576344a3f94d6650342d042c8bf6c584
+SHA1: 811233fdf24dc89771b648eb82d5309c221e6904
+SHA256: d9313782b70d28a01911e924d44d2d7995f8e04015543d6b6cc78c6d1af5053b
+Section: Tweaks
+Description: 在主屏幕查看应用数据与管理应用
+Author: iosdump
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
 Name: AppData
 
 Package: com.lenglengyu.luyinzjpro
@@ -243,6 +243,24 @@ Sileodepiction: https://repo.lenglengyu.top/packageInfo/luyinzjprosileo
 
 Package: com.lenglengyu.vmoonpro
 Version: 0.0.1
+Architecture: iphoneos-arm
+Maintainer: lenglengyu <lenglengyu@126.com>
+Installed-Size: 660
+Depends: mobilesubstrate
+Filename: ./debs/VmoonPro.0.0.1有根.deb
+Size: 107044
+MD5sum: 650c839f5ca360a8606b11425a08c68c
+SHA1: 0707e7bc5947617593636aa15502bd9470aeeec1
+SHA256: c5b3939d64cc277a8c13ec1f2d5043d64ed2c8fbefa9992b1286997255c786af
+Section: Tweaks
+Description: 解锁会员权限。
+Author: lenglengyu
+Depiction: https://repo.lenglengyu.top/packageInfo/vmoonpro.html
+Name: Vmoon Pro
+Sileodepiction: https://repo.lenglengyu.top/packageInfo/vmoonprosileo
+
+Package: com.lenglengyu.vmoonpro
+Version: 0.0.1
 Architecture: iphoneos-arm64
 Maintainer: lenglengyu <lenglengyu@126.com>
 Installed-Size: 660
@@ -259,23 +277,36 @@ Depiction: https://repo.lenglengyu.top/packageInfo/vmoonpro.html
 Name: Vmoon Pro
 Sileodepiction: https://repo.lenglengyu.top/packageInfo/vmoonprosileo
 
-Package: com.lenglengyu.vmoonpro
-Version: 0.0.1
-Architecture: iphoneos-arm
-Maintainer: lenglengyu <lenglengyu@126.com>
-Installed-Size: 660
+Package: com.saihgupr.remotecompanioncn
+Version: 440
+Architecture: iphoneos-arm64e
+Maintainer: 777qwq
+Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate
-Filename: ./debs/VmoonPro.0.0.1有根.deb
-Size: 107044
-MD5sum: 650c839f5ca360a8606b11425a08c68c
-SHA1: 0707e7bc5947617593636aa15502bd9470aeeec1
-SHA256: c5b3939d64cc277a8c13ec1f2d5043d64ed2c8fbefa9992b1286997255c786af
-Section: Tweaks
-Description: 解锁会员权限。
-Author: lenglengyu
-Depiction: https://repo.lenglengyu.top/packageInfo/vmoonpro.html
-Name: Vmoon Pro
-Sileodepiction: https://repo.lenglengyu.top/packageInfo/vmoonprosileo
+Filename: ./debs/com.saihgupr.remotecompanioncn_440_iphoneos-arm64e-2.deb
+Size: 164630
+MD5sum: 9f86621063ae066bae5318b261e925fa
+SHA1: b5cd0bb954092b029c7e89b92b4f6a4c02356c7f
+SHA256: f95edfdc62b13e5464c2a59d334fe241b1bd0de2f0e103f2c1302fce896115df
+Section: Localization
+Description: RemoteCompanion 4.4.0 外挂汉化：1012 条精确映射 + 107 条动态正则 + Web UI 中文版。运行时注入翻译，不改动原包文件。
+Author: 777qwq
+Name: RemoteCompanion CN (Externalized)
+
+Package: com.saihgupr.remotecompanioncn
+Version: 440
+Architecture: iphoneos-arm64
+Maintainer: 777qwq
+Depends: mobilesubstrate
+Filename: ./debs/RemoteCompanion CN (Externalized)_440_iphoneos-arm64.deb
+Size: 721088
+MD5sum: b641f7b5bacafead37554726731d4427
+SHA1: 5ef2e77aad4aa97fdc521c148624e610b46c7c3e
+SHA256: ad7452093a234b79d602ae5691bda6097f736d1dc03e0528e8dce9a927fa6e84
+Section: Localization
+Description: RemoteCompanion 4.4.0 外挂汉化：1012 条精确映射 + 107 条动态正则 + Web UI 中文版。运行时注入翻译，不改动原包文件。
+Author: 777qwq
+Name: RemoteCompanion CN (Externalized)
 
 Package: com.saihgupr.remotecompanioncn
 Version: 6.0.0-cn1
@@ -344,22 +375,6 @@ Name: AlarmVibrate
 
 Package: com.yaowell.audiorecordercontrol
 Version: 0.2
-Architecture: iphoneos-arm64
-Maintainer: yaowell
-Installed-Size: 300
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
-Filename: ./debs/com.yaowell.audiorecordercontrol_0.2_iphoneos-arm64.deb
-Size: 5382
-MD5sum: 1a6447a8c6e78fed9710ad297693fcd4
-SHA1: bc3f0fc0b5e834b2768f1a85cab8061522369bbb
-SHA256: 76f8f58163e4d286e64326dba9eb35d76b63985b03c7aeb59122e3acec466e04
-Section: Tweaks
-Description: 为 AudioRecorder XS 提供悬浮球与录音控制，可配合手势插件、快捷指令等使用。命令：arxs ui（显示/隐藏悬浮球）、arxs record（开/关录音并显示/隐藏悬浮球）、arxs toggle（仅开/关录音，不显示悬浮球）
-Author: yaowell
-Name: AudioRecorder Control
-
-Package: com.yaowell.audiorecordercontrol
-Version: 0.2
 Architecture: iphoneos-arm64e
 Maintainer: yaowell
 Installed-Size: 300
@@ -374,21 +389,21 @@ Description: 为 AudioRecorder XS 提供悬浮球与录音控制，可配合手�
 Author: yaowell
 Name: AudioRecorder Control
 
-Package: com.yaowell.batterymirrorlite
-Version: 1.1
-Architecture: iphoneos-arm64e
+Package: com.yaowell.audiorecordercontrol
+Version: 0.2
+Architecture: iphoneos-arm64
 Maintainer: yaowell
-Installed-Size: 172
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: ./debs/com.yaowell.batterymirrorlite_1.1_iphoneos-arm64e.deb
-Size: 12756
-MD5sum: 720bf18be392997c3127867c4ca69cfc
-SHA1: ee96a09286249d9c6378e715d36576c94ad38ca6
-SHA256: b3005009956904f76089800130302d6a56ec6b5429c8baeb40ab0b78fd334374
+Installed-Size: 300
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/com.yaowell.audiorecordercontrol_0.2_iphoneos-arm64.deb
+Size: 5382
+MD5sum: 1a6447a8c6e78fed9710ad297693fcd4
+SHA1: bc3f0fc0b5e834b2768f1a85cab8061522369bbb
+SHA256: 76f8f58163e4d286e64326dba9eb35d76b63985b03c7aeb59122e3acec466e04
 Section: Tweaks
-Description: 将控制中心低电量模块图标替换为状态栏电池胶囊图标（适合非全面屏或隐藏了控制中心状态栏、且未开启顶部电量百分比时，方便查看实时电量）。基于 futur3sn0w 开源项目修改，去除设置项 Replaces Low Power Mode toggle icon with statusbar battery pill icon for easier battery viewing in Control Center.
-Author: yaowell futur3sn0w
-Name: BatteryMirror Lite
+Description: 为 AudioRecorder XS 提供悬浮球与录音控制，可配合手势插件、快捷指令等使用。命令：arxs ui（显示/隐藏悬浮球）、arxs record（开/关录音并显示/隐藏悬浮球）、arxs toggle（仅开/关录音，不显示悬浮球）
+Author: yaowell
+Name: AudioRecorder Control
 
 Package: com.yaowell.batterymirrorlite
 Version: 1.1
@@ -401,6 +416,22 @@ Size: 12846
 MD5sum: 625e65b2e7777c844fd767a689c565ca
 SHA1: cd82790d9111a7b97c28b73dbf7b0b9d616dea1e
 SHA256: bc322e5b29eed238e6409cd2b37491be10a880c805ac5413fff4d31faef9d6da
+Section: Tweaks
+Description: 将控制中心低电量模块图标替换为状态栏电池胶囊图标（适合非全面屏或隐藏了控制中心状态栏、且未开启顶部电量百分比时，方便查看实时电量）。基于 futur3sn0w 开源项目修改，去除设置项 Replaces Low Power Mode toggle icon with statusbar battery pill icon for easier battery viewing in Control Center.
+Author: yaowell futur3sn0w
+Name: BatteryMirror Lite
+
+Package: com.yaowell.batterymirrorlite
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: yaowell
+Installed-Size: 172
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/com.yaowell.batterymirrorlite_1.1_iphoneos-arm64e.deb
+Size: 12756
+MD5sum: 720bf18be392997c3127867c4ca69cfc
+SHA1: ee96a09286249d9c6378e715d36576c94ad38ca6
+SHA256: b3005009956904f76089800130302d6a56ec6b5429c8baeb40ab0b78fd334374
 Section: Tweaks
 Description: 将控制中心低电量模块图标替换为状态栏电池胶囊图标（适合非全面屏或隐藏了控制中心状态栏、且未开启顶部电量百分比时，方便查看实时电量）。基于 futur3sn0w 开源项目修改，去除设置项 Replaces Low Power Mode toggle icon with statusbar battery pill icon for easier battery viewing in Control Center.
 Author: yaowell futur3sn0w
@@ -440,22 +471,6 @@ Name: CellBell
 
 Package: com.yaowell.cellbell
 Version: 1.1
-Architecture: iphoneos-arm64
-Maintainer: yaowell
-Installed-Size: 168
-Depends: mobilesubstrate
-Filename: ./debs/com.yaowell.cellbell_1.1_iphoneos-arm64.deb
-Size: 7788
-MD5sum: 41e914c7d603e017bbc535edabd278f3
-SHA1: b88fea6722607650bef6b887c0a2086cc437f2f0
-SHA256: 4f7e164a80be1aa4c0aae89049fa25baa7753dea1d4262a799f9377537aa5a8c
-Section: Tweaks
-Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
-Author: yaowell & 半生年华
-Name: CellBell
-
-Package: com.yaowell.cellbell
-Version: 1.1
 Architecture: iphoneos-arm64e
 Maintainer: yaowell
 Installed-Size: 168
@@ -470,21 +485,21 @@ Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables
 Author: yaowell & 半生年华
 Name: CellBell
 
-Package: com.yaowell.cowbellx
-Version: 1.0.0
-Architecture: iphoneos-arm64e
+Package: com.yaowell.cellbell
+Version: 1.1
+Architecture: iphoneos-arm64
 Maintainer: yaowell
-Installed-Size: 172
+Installed-Size: 168
 Depends: mobilesubstrate
-Filename: ./debs/com.yaowell.cowbellx_1.0.0_iphoneos-arm64e.deb
-Size: 8676
-MD5sum: 546a266d08dfe8781b9bd24d63e2f19f
-SHA1: c4138e032acccc5f376be82bad7216d0e99d4e05
-SHA256: 01a120c53bd763475553ec6919299d11d6599831b86b003ad27fe448588f9205
+Filename: ./debs/com.yaowell.cellbell_1.1_iphoneos-arm64.deb
+Size: 7788
+MD5sum: 41e914c7d603e017bbc535edabd278f3
+SHA1: b88fea6722607650bef6b887c0a2086cc437f2f0
+SHA256: 4f7e164a80be1aa4c0aae89049fa25baa7753dea1d4262a799f9377537aa5a8c
 Section: Tweaks
-Description: 低电量模块电池显示百分比图标 填充条随电量实时变化 Battery percent in Low Power Module Icons and fill bars adjust dynamically with battery leve.
-Author: yaowell
-Name: CowbellX
+Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
+Author: yaowell & 半生年华
+Name: CellBell
 
 Package: com.yaowell.cowbellx
 Version: 1.0.0
@@ -497,6 +512,22 @@ Size: 8726
 MD5sum: fef9faab80215e6adae47ed89a00f31d
 SHA1: 7eb229b4ebca4b4a8b1cc4b12b85aee5120dc3d9
 SHA256: 5c3ea438e57625f9347e390c16ad33f105f895ec610efcd0fcaeb65ca18e0f40
+Section: Tweaks
+Description: 低电量模块电池显示百分比图标 填充条随电量实时变化 Battery percent in Low Power Module Icons and fill bars adjust dynamically with battery leve.
+Author: yaowell
+Name: CowbellX
+
+Package: com.yaowell.cowbellx
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: yaowell
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: ./debs/com.yaowell.cowbellx_1.0.0_iphoneos-arm64e.deb
+Size: 8676
+MD5sum: 546a266d08dfe8781b9bd24d63e2f19f
+SHA1: c4138e032acccc5f376be82bad7216d0e99d4e05
+SHA256: 01a120c53bd763475553ec6919299d11d6599831b86b003ad27fe448588f9205
 Section: Tweaks
 Description: 低电量模块电池显示百分比图标 填充条随电量实时变化 Battery percent in Low Power Module Icons and fill bars adjust dynamically with battery leve.
 Author: yaowell
@@ -536,22 +567,6 @@ Name: DND Haptics
 
 Package: com.yaowell.hideavcontrols
 Version: 1.1
-Architecture: iphoneos-arm64
-Maintainer: yaowell
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
-Filename: ./debs/com.yaowell.hideavcontrols_1.1_iphoneos-arm64.deb
-Size: 4734
-MD5sum: 2068410ccc205a7e26daf365d8952836
-SHA1: fc7a8750cbd6a5ef8772a8768fda67cc294b1e48
-SHA256: 667324b53bc18572709aa9c6df9702ac5d6be91a9193130d4147b104bb1ba2be
-Section: Tweaks
-Description: 隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center
-Author: yaowell
-Name: HideAVControls
-
-Package: com.yaowell.hideavcontrols
-Version: 1.1
 Architecture: iphoneos-arm64e
 Maintainer: yaowell
 Installed-Size: 168
@@ -561,6 +576,22 @@ Size: 4682
 MD5sum: 7533f8f64f4b9b632078c5ff7eb405d7
 SHA1: 237380c34fc2fb1922acbea8cfaef3fd4f10c418
 SHA256: 19200b6c5860b0338fca1e927923d5467bbce750db2c1633a33f581b52e0d5bd
+Section: Tweaks
+Description: 隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center
+Author: yaowell
+Name: HideAVControls
+
+Package: com.yaowell.hideavcontrols
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: yaowell
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/com.yaowell.hideavcontrols_1.1_iphoneos-arm64.deb
+Size: 4734
+MD5sum: 2068410ccc205a7e26daf365d8952836
+SHA1: fc7a8750cbd6a5ef8772a8768fda67cc294b1e48
+SHA256: 667324b53bc18572709aa9c6df9702ac5d6be91a9193130d4147b104bb1ba2be
 Section: Tweaks
 Description: 隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center
 Author: yaowell
