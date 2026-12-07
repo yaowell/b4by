@@ -309,6 +309,37 @@ Author: 777qwq
 Name: RemoteCompanion CN (Externalized)
 
 Package: com.saihgupr.remotecompanioncn
+Version: 470
+Architecture: iphoneos-arm64
+Maintainer: 777qwq
+Depends: mobilesubstrate
+Filename: ./debs/RemoteCompanion CN (Externalized)_470_iphoneos-arm64.deb
+Size: 1011392
+MD5sum: de65a9d022818cb28000686b12170b58
+SHA1: 336055bb9bbfe7926f8a65c399d66e039f0c329f
+SHA256: fc363184aeae5e90bf511d56fd4133d1a1d861618ac52250b0812481ac2d1645
+Section: Localization
+Description: RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。
+Author: 777qwq yaowell
+Name: RemoteCompanion CN (Externalized)
+
+Package: com.saihgupr.remotecompanioncn
+Version: 470
+Architecture: iphoneos-arm64e
+Maintainer: 777qwq
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: ./debs/com.saihgupr.remotecompanioncn_470_iphoneos-arm64e-1.deb
+Size: 236008
+MD5sum: ee81467f7b2212e1151bbcc13ff1ba1f
+SHA1: e31ad2a176b0280b8597e1e0f1f3783e951e136f
+SHA256: 425698c445b2e2f675dd3414df1d40be9df8d2dd288693e7a7a80171cc8a3dac
+Section: Localization
+Description: RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。
+Author: 777qwq yaowell
+Name: RemoteCompanion CN (Externalized)
+
+Package: com.saihgupr.remotecompanioncn
 Version: 6.0.0-cn1
 Architecture: iphoneos-arm64
 Maintainer: 777qwq
