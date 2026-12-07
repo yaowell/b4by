@@ -279,22 +279,6 @@ Sileodepiction: https://repo.lenglengyu.top/packageInfo/vmoonprosileo
 
 Package: com.saihgupr.remotecompanioncn
 Version: 440
-Architecture: iphoneos-arm64e
-Maintainer: 777qwq
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate
-Filename: ./debs/com.saihgupr.remotecompanioncn_440_iphoneos-arm64e-2.deb
-Size: 164630
-MD5sum: 9f86621063ae066bae5318b261e925fa
-SHA1: b5cd0bb954092b029c7e89b92b4f6a4c02356c7f
-SHA256: f95edfdc62b13e5464c2a59d334fe241b1bd0de2f0e103f2c1302fce896115df
-Section: Localization
-Description: RemoteCompanion 4.4.0 外挂汉化：1012 条精确映射 + 107 条动态正则 + Web UI 中文版。运行时注入翻译，不改动原包文件。
-Author: 777qwq
-Name: RemoteCompanion CN (Externalized)
-
-Package: com.saihgupr.remotecompanioncn
-Version: 440
 Architecture: iphoneos-arm64
 Maintainer: 777qwq
 Depends: mobilesubstrate
