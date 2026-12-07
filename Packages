@@ -277,21 +277,6 @@ Depiction: https://repo.lenglengyu.top/packageInfo/vmoonpro.html
 Name: Vmoon Pro
 Sileodepiction: https://repo.lenglengyu.top/packageInfo/vmoonprosileo
 
-Package: com.saihgupr.remotecompanioncn
-Version: 470
-Architecture: iphoneos-arm64
-Maintainer: 777qwq
-Depends: mobilesubstrate
-Filename: ./debs/RemoteCompanion CN (Externalized)_470_iphoneos-arm64.deb
-Size: 1011392
-MD5sum: de65a9d022818cb28000686b12170b58
-SHA1: 336055bb9bbfe7926f8a65c399d66e039f0c329f
-SHA256: fc363184aeae5e90bf511d56fd4133d1a1d861618ac52250b0812481ac2d1645
-Section: Localization
-Description: RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。
-Author: 777qwq yaowell
-Name: RemoteCompanion CN (Externalized)
-
 Package: com.yaowell.alarmvibrate
 Version: 1.0
 Architecture: iphoneos-arm64
