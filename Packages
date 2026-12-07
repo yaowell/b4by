@@ -1,23 +1,5 @@
 Package: cn.yttxcs.bidl
 Version: 1.1.1
-Architecture: iphoneos-arm64
-Maintainer: 他是个疯子 <409774743@qq.com>
-Installed-Size: 19549
-Depends: mobilesubstrate, firmware (>= 5.0)
-Filename: ./debs/BiliDownloader「哔哩哔哩视频导出」.1.1.1.deb
-Size: 6335396
-MD5sum: 957bc40a8d04b6d48106fb724c3b4ff4
-SHA1: c104ef9ec605245b9a2281c56ff490d2884dccc1
-SHA256: 6e728760694573e38fc1d74f280c4859a38878e943cefeedf3e6d450e9c59ca9
-Section: 插件
-Description: 在bilibili应用程序上下载并导出任何视频。
-Author: LNSSPsd  <409774743@qq.com>
-Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
-Name: BiliDownloader「哔哩哔哩视频导出」
-Sponsor: 幺筒源<409774743@qq.com>
-
-Package: cn.yttxcs.bidl
-Version: 1.1.1
 Architecture: iphoneos-arm
 Maintainer: 他是个疯子 <409774743@qq.com>
 Installed-Size: 19549
@@ -27,6 +9,24 @@ Size: 6434316
 MD5sum: 357dee4d99c3de989e1a9e50d621b1dd
 SHA1: c3ed1e300de449b78ef807c27169472b5117caa8
 SHA256: bb6835a399a87d45d8b8540f6d80eaa8aee0452d4bff35b7f201bfc32c1b35b9
+Section: 插件
+Description: 在bilibili应用程序上下载并导出任何视频。
+Author: LNSSPsd  <409774743@qq.com>
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Name: BiliDownloader「哔哩哔哩视频导出」
+Sponsor: 幺筒源<409774743@qq.com>
+
+Package: cn.yttxcs.bidl
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: 他是个疯子 <409774743@qq.com>
+Installed-Size: 19549
+Depends: mobilesubstrate, firmware (>= 5.0)
+Filename: ./debs/BiliDownloader「哔哩哔哩视频导出」.1.1.1.deb
+Size: 6335396
+MD5sum: 957bc40a8d04b6d48106fb724c3b4ff4
+SHA1: c104ef9ec605245b9a2281c56ff490d2884dccc1
+SHA256: 6e728760694573e38fc1d74f280c4859a38878e943cefeedf3e6d450e9c59ca9
 Section: 插件
 Description: 在bilibili应用程序上下载并导出任何视频。
 Author: LNSSPsd  <409774743@qq.com>
@@ -88,22 +88,6 @@ Sponsor: ABCydia <http://www.abcydia.com>
 
 Package: com.brunonfl.wicellswitcher
 Version: 2.0
-Architecture: iphoneos-arm64e
-Maintainer: Bruno Andrade <brubiluco@globo.com>
-Installed-Size: 352
-Depends: mobilesubstrate, ws.hbang.common (>= 1.11)
-Filename: ./debs/com.brunonfl.wicellswitcher_2.0_iphoneos-arm64e.deb
-Size: 7906
-MD5sum: 18a98a7943ab15a2e4ca5a4ec88f8ab2
-SHA1: 5e90654611ab44bca20eb34371a4760a92b4ee81
-SHA256: 094bef134823ed74c3753b0ff6634bd831dfc13c13e20c960a93d8e3470439e2
-Section: Tweaks
-Description: Switch between Wi-Fi and Cellular the Smart Way!
-Author: Bruno Andrade <brubiluco@globo.com>
-Name: WiCellSwitcher
-
-Package: com.brunonfl.wicellswitcher
-Version: 2.0
 Architecture: iphoneos-arm64
 Maintainer: Bruno Andrade <brubiluco@globo.com>
 Installed-Size: 352
@@ -118,24 +102,21 @@ Description: Switch between Wi-Fi and Cellular the Smart Way!
 Author: Bruno Andrade <brubiluco@globo.com>
 Name: WiCellSwitcher
 
-Package: com.cydiabc.ctpjcrack
-Version: 0.1.1
-Architecture: iphoneos-arm
-Maintainer: Ai-小苹果
-Depends: mobilesubstrate
-Filename: ./debs/长图拼接增强插件.0.1.1有根.deb
-Size: 6900
-MD5sum: 04aadb4c82452f4ef6e1816bbdec8377
-SHA1: 37cc5f76bd987e73fe2840e8ff1771a82318203c
-SHA256: 9fefbff188ddb7b110163a6c519b382faa9b93448f08751b7101cca9874c7401
-Section: 插件
-Description: 长图拼接开启高级版权限
-A12: 1
-Author: Netskao
-Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
-Icon2: 1.png
-Name: 长图拼接增强插件
-Sponsor: Ai-小苹果
+Package: com.brunonfl.wicellswitcher
+Version: 2.0
+Architecture: iphoneos-arm64e
+Maintainer: Bruno Andrade <brubiluco@globo.com>
+Installed-Size: 352
+Depends: mobilesubstrate, ws.hbang.common (>= 1.11)
+Filename: ./debs/com.brunonfl.wicellswitcher_2.0_iphoneos-arm64e.deb
+Size: 7906
+MD5sum: 18a98a7943ab15a2e4ca5a4ec88f8ab2
+SHA1: 5e90654611ab44bca20eb34371a4760a92b4ee81
+SHA256: 094bef134823ed74c3753b0ff6634bd831dfc13c13e20c960a93d8e3470439e2
+Section: Tweaks
+Description: Switch between Wi-Fi and Cellular the Smart Way!
+Author: Bruno Andrade <brubiluco@globo.com>
+Name: WiCellSwitcher
 
 Package: com.cydiabc.ctpjcrack
 Version: 0.1.1
@@ -147,6 +128,25 @@ Size: 3328
 MD5sum: 08a9dd1c2eb60b1f0493178de4a7d374
 SHA1: a3666391967e7f6355fdf708df6b57134e9dd3ec
 SHA256: cb8e94b63e20a46a68c7b969bcf231c5e3f09a7f6174c07f49167113285a84d4
+Section: 插件
+Description: 长图拼接开启高级版权限
+A12: 1
+Author: Netskao
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Icon2: 1.png
+Name: 长图拼接增强插件
+Sponsor: Ai-小苹果
+
+Package: com.cydiabc.ctpjcrack
+Version: 0.1.1
+Architecture: iphoneos-arm
+Maintainer: Ai-小苹果
+Depends: mobilesubstrate
+Filename: ./debs/长图拼接增强插件.0.1.1有根.deb
+Size: 6900
+MD5sum: 04aadb4c82452f4ef6e1816bbdec8377
+SHA1: 37cc5f76bd987e73fe2840e8ff1771a82318203c
+SHA256: 9fefbff188ddb7b110163a6c519b382faa9b93448f08751b7101cca9874c7401
 Section: 插件
 Description: 长图拼接开启高级版权限
 A12: 1
@@ -190,6 +190,23 @@ Name: SilentNotifs
 
 Package: com.iosdump.appdata
 Version: 2.7.5
+Architecture: iphoneos-arm64
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: ./debs/AppData-2.7.5.deb
+Size: 2093766
+MD5sum: 576344a3f94d6650342d042c8bf6c584
+SHA1: 811233fdf24dc89771b648eb82d5309c221e6904
+SHA256: d9313782b70d28a01911e924d44d2d7995f8e04015543d6b6cc78c6d1af5053b
+Section: Tweaks
+Description: 在主屏幕查看应用数据与管理应用
+Author: iosdump
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+Name: AppData
+
+Package: com.iosdump.appdata
+Version: 2.7.5
 Architecture: iphoneos-arm64e
 Maintainer: iosdump
 Pre-Depends: rootless-compat(>= 0.9)
@@ -204,23 +221,6 @@ Section: Tweaks
 Description: 在主屏幕查看应用数据与管理应用
 Author: iosdump
 Icon: https://huayuarc.github.io/icon/AppData.png
-Name: AppData
-
-Package: com.iosdump.appdata
-Version: 2.7.5
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
-Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
-Filename: ./debs/AppData-2.7.5.deb
-Size: 2093766
-MD5sum: 576344a3f94d6650342d042c8bf6c584
-SHA1: 811233fdf24dc89771b648eb82d5309c221e6904
-SHA256: d9313782b70d28a01911e924d44d2d7995f8e04015543d6b6cc78c6d1af5053b
-Section: Tweaks
-Description: 在主屏幕查看应用数据与管理应用
-Author: iosdump
-Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
 Name: AppData
 
 Package: com.lenglengyu.luyinzjpro
@@ -243,24 +243,6 @@ Sileodepiction: https://repo.lenglengyu.top/packageInfo/luyinzjprosileo
 
 Package: com.lenglengyu.vmoonpro
 Version: 0.0.1
-Architecture: iphoneos-arm
-Maintainer: lenglengyu <lenglengyu@126.com>
-Installed-Size: 660
-Depends: mobilesubstrate
-Filename: ./debs/VmoonPro.0.0.1有根.deb
-Size: 107044
-MD5sum: 650c839f5ca360a8606b11425a08c68c
-SHA1: 0707e7bc5947617593636aa15502bd9470aeeec1
-SHA256: c5b3939d64cc277a8c13ec1f2d5043d64ed2c8fbefa9992b1286997255c786af
-Section: Tweaks
-Description: 解锁会员权限。
-Author: lenglengyu
-Depiction: https://repo.lenglengyu.top/packageInfo/vmoonpro.html
-Name: Vmoon Pro
-Sileodepiction: https://repo.lenglengyu.top/packageInfo/vmoonprosileo
-
-Package: com.lenglengyu.vmoonpro
-Version: 0.0.1
 Architecture: iphoneos-arm64
 Maintainer: lenglengyu <lenglengyu@126.com>
 Installed-Size: 660
@@ -277,20 +259,23 @@ Depiction: https://repo.lenglengyu.top/packageInfo/vmoonpro.html
 Name: Vmoon Pro
 Sileodepiction: https://repo.lenglengyu.top/packageInfo/vmoonprosileo
 
-Package: com.saihgupr.remotecompanioncn
-Version: 440
-Architecture: iphoneos-arm64
-Maintainer: 777qwq
+Package: com.lenglengyu.vmoonpro
+Version: 0.0.1
+Architecture: iphoneos-arm
+Maintainer: lenglengyu <lenglengyu@126.com>
+Installed-Size: 660
 Depends: mobilesubstrate
-Filename: ./debs/RemoteCompanion CN (Externalized)_440_iphoneos-arm64.deb
-Size: 721088
-MD5sum: b641f7b5bacafead37554726731d4427
-SHA1: 5ef2e77aad4aa97fdc521c148624e610b46c7c3e
-SHA256: ad7452093a234b79d602ae5691bda6097f736d1dc03e0528e8dce9a927fa6e84
-Section: Localization
-Description: RemoteCompanion 4.4.0 外挂汉化：1012 条精确映射 + 107 条动态正则 + Web UI 中文版。运行时注入翻译，不改动原包文件。
-Author: 777qwq
-Name: RemoteCompanion CN (Externalized)
+Filename: ./debs/VmoonPro.0.0.1有根.deb
+Size: 107044
+MD5sum: 650c839f5ca360a8606b11425a08c68c
+SHA1: 0707e7bc5947617593636aa15502bd9470aeeec1
+SHA256: c5b3939d64cc277a8c13ec1f2d5043d64ed2c8fbefa9992b1286997255c786af
+Section: Tweaks
+Description: 解锁会员权限。
+Author: lenglengyu
+Depiction: https://repo.lenglengyu.top/packageInfo/vmoonpro.html
+Name: Vmoon Pro
+Sileodepiction: https://repo.lenglengyu.top/packageInfo/vmoonprosileo
 
 Package: com.saihgupr.remotecompanioncn
 Version: 470
@@ -309,22 +294,6 @@ Name: RemoteCompanion CN (Externalized)
 
 Package: com.yaowell.alarmvibrate
 Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: yaowell
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
-Filename: ./debs/com.yaowell.alarmvibrate_1.0_iphoneos-arm64e.deb
-Size: 3172
-MD5sum: 634639d41530bd8b498f643ffa322523
-SHA1: 119b102ef6924ff12e3c1b3bbbc0772a58613582
-SHA256: 5be3a9c76e27f070f375f621b5d694f5a61418abcf728e94a8a3602860ef7055
-Section: Tweaks
-Description: 震动关闭时 闹钟仍保持正常震动Keeps the native Clock alarm vibration working when system vibration is disabled.
-Author: yaowell
-Name: AlarmVibrate
-
-Package: com.yaowell.alarmvibrate
-Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: yaowell
 Installed-Size: 168
@@ -334,6 +303,22 @@ Size: 3230
 MD5sum: 0b485228bf91d5592b6729b3ff5682af
 SHA1: 66a8b6dd45af47048cfef27c027987e54f574c7a
 SHA256: eae593da77f71aa7adae50b378568694baa1188f39f90f62ae803b8579547407
+Section: Tweaks
+Description: 震动关闭时 闹钟仍保持正常震动Keeps the native Clock alarm vibration working when system vibration is disabled.
+Author: yaowell
+Name: AlarmVibrate
+
+Package: com.yaowell.alarmvibrate
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: yaowell
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/com.yaowell.alarmvibrate_1.0_iphoneos-arm64e.deb
+Size: 3172
+MD5sum: 634639d41530bd8b498f643ffa322523
+SHA1: 119b102ef6924ff12e3c1b3bbbc0772a58613582
+SHA256: 5be3a9c76e27f070f375f621b5d694f5a61418abcf728e94a8a3602860ef7055
 Section: Tweaks
 Description: 震动关闭时 闹钟仍保持正常震动Keeps the native Clock alarm vibration working when system vibration is disabled.
 Author: yaowell
@@ -437,22 +422,6 @@ Name: CellBell
 
 Package: com.yaowell.cellbell
 Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: yaowell
-Installed-Size: 168
-Depends: mobilesubstrate
-Filename: ./debs/com.yaowell.cellbell_1.1_iphoneos-arm64e.deb
-Size: 7728
-MD5sum: d46144684c4f0c75f035653f7d8aea0a
-SHA1: e05ba69594aa11d9da1b414046745c48626f16ce
-SHA256: 1d241554df48f86b136c0a143ea0371380e853be153ece31c385d5100ae6fe63
-Section: Tweaks
-Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
-Author: yaowell & 半生年华
-Name: CellBell
-
-Package: com.yaowell.cellbell
-Version: 1.1
 Architecture: iphoneos-arm64
 Maintainer: yaowell
 Installed-Size: 168
@@ -468,20 +437,19 @@ Author: yaowell & 半生年华
 Name: CellBell
 
 Package: com.yaowell.cellbell
-Version: 1.2
-Architecture: iphoneos-arm64
+Version: 1.1
+Architecture: iphoneos-arm64e
 Maintainer: yaowell
 Installed-Size: 168
 Depends: mobilesubstrate
-Filename: ./debs/com.yaowell.cellbell_1.2_iphoneos-arm64.deb
-Size: 5914
-MD5sum: e323a7acea658ba860da5ebc62dc6441
-SHA1: 70c44825e76267dae6aeb85bfbcd56ba1c527e8c
-SHA256: 20f52ceba286f128706080fc3e98980e490e37f427b7f571d5d997f962c979f2
+Filename: ./debs/com.yaowell.cellbell_1.1_iphoneos-arm64e.deb
+Size: 7728
+MD5sum: d46144684c4f0c75f035653f7d8aea0a
+SHA1: e05ba69594aa11d9da1b414046745c48626f16ce
+SHA256: 1d241554df48f86b136c0a143ea0371380e853be153ece31c385d5100ae6fe63
 Section: Tweaks
 Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
- 1.2 去除充电图标，解决 1.1 中 ⚡️ 图标在下拉/收起控制中心时的闪烁问题；如需保留充电图标请降级至 1.1
-Author: yaowell
+Author: yaowell & 半生年华
 Name: CellBell
 
 Package: com.yaowell.cellbell
@@ -501,21 +469,22 @@ Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables
 Author: yaowell
 Name: CellBell
 
-Package: com.yaowell.cowbellx
-Version: 1.0.0
+Package: com.yaowell.cellbell
+Version: 1.2
 Architecture: iphoneos-arm64
 Maintainer: yaowell
-Installed-Size: 172
+Installed-Size: 168
 Depends: mobilesubstrate
-Filename: ./debs/com.yaowell.cowbellx_1.0.0_iphoneos-arm64.deb
-Size: 8726
-MD5sum: fef9faab80215e6adae47ed89a00f31d
-SHA1: 7eb229b4ebca4b4a8b1cc4b12b85aee5120dc3d9
-SHA256: 5c3ea438e57625f9347e390c16ad33f105f895ec610efcd0fcaeb65ca18e0f40
+Filename: ./debs/com.yaowell.cellbell_1.2_iphoneos-arm64.deb
+Size: 5914
+MD5sum: e323a7acea658ba860da5ebc62dc6441
+SHA1: 70c44825e76267dae6aeb85bfbcd56ba1c527e8c
+SHA256: 20f52ceba286f128706080fc3e98980e490e37f427b7f571d5d997f962c979f2
 Section: Tweaks
-Description: 低电量模块电池显示百分比图标 填充条随电量实时变化 Battery percent in Low Power Module Icons and fill bars adjust dynamically with battery leve.
+Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
+ 1.2 去除充电图标，解决 1.1 中 ⚡️ 图标在下拉/收起控制中心时的闪烁问题；如需保留充电图标请降级至 1.1
 Author: yaowell
-Name: CowbellX
+Name: CellBell
 
 Package: com.yaowell.cowbellx
 Version: 1.0.0
@@ -528,6 +497,22 @@ Size: 8676
 MD5sum: 546a266d08dfe8781b9bd24d63e2f19f
 SHA1: c4138e032acccc5f376be82bad7216d0e99d4e05
 SHA256: 01a120c53bd763475553ec6919299d11d6599831b86b003ad27fe448588f9205
+Section: Tweaks
+Description: 低电量模块电池显示百分比图标 填充条随电量实时变化 Battery percent in Low Power Module Icons and fill bars adjust dynamically with battery leve.
+Author: yaowell
+Name: CowbellX
+
+Package: com.yaowell.cowbellx
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: yaowell
+Installed-Size: 172
+Depends: mobilesubstrate
+Filename: ./debs/com.yaowell.cowbellx_1.0.0_iphoneos-arm64.deb
+Size: 8726
+MD5sum: fef9faab80215e6adae47ed89a00f31d
+SHA1: 7eb229b4ebca4b4a8b1cc4b12b85aee5120dc3d9
+SHA256: 5c3ea438e57625f9347e390c16ad33f105f895ec610efcd0fcaeb65ca18e0f40
 Section: Tweaks
 Description: 低电量模块电池显示百分比图标 填充条随电量实时变化 Battery percent in Low Power Module Icons and fill bars adjust dynamically with battery leve.
 Author: yaowell
@@ -567,22 +552,6 @@ Name: DND Haptics
 
 Package: com.yaowell.hideavcontrols
 Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: yaowell
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
-Filename: ./debs/com.yaowell.hideavcontrols_1.1_iphoneos-arm64e.deb
-Size: 4682
-MD5sum: 7533f8f64f4b9b632078c5ff7eb405d7
-SHA1: 237380c34fc2fb1922acbea8cfaef3fd4f10c418
-SHA256: 19200b6c5860b0338fca1e927923d5467bbce750db2c1633a33f581b52e0d5bd
-Section: Tweaks
-Description: 隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center
-Author: yaowell
-Name: HideAVControls
-
-Package: com.yaowell.hideavcontrols
-Version: 1.1
 Architecture: iphoneos-arm64
 Maintainer: yaowell
 Installed-Size: 168
@@ -592,6 +561,22 @@ Size: 4734
 MD5sum: 2068410ccc205a7e26daf365d8952836
 SHA1: fc7a8750cbd6a5ef8772a8768fda67cc294b1e48
 SHA256: 667324b53bc18572709aa9c6df9702ac5d6be91a9193130d4147b104bb1ba2be
+Section: Tweaks
+Description: 隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center
+Author: yaowell
+Name: HideAVControls
+
+Package: com.yaowell.hideavcontrols
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: yaowell
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/com.yaowell.hideavcontrols_1.1_iphoneos-arm64e.deb
+Size: 4682
+MD5sum: 7533f8f64f4b9b632078c5ff7eb405d7
+SHA1: 237380c34fc2fb1922acbea8cfaef3fd4f10c418
+SHA256: 19200b6c5860b0338fca1e927923d5467bbce750db2c1633a33f581b52e0d5bd
 Section: Tweaks
 Description: 隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center
 Author: yaowell
