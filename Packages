@@ -501,6 +501,40 @@ Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables
 Author: yaowell & 半生年华
 Name: CellBell
 
+Package: com.yaowell.cellbell
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: yaowell
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.yaowell.cellbell_1.2_iphoneos-arm64.deb
+Size: 5914
+MD5sum: e323a7acea658ba860da5ebc62dc6441
+SHA1: 70c44825e76267dae6aeb85bfbcd56ba1c527e8c
+SHA256: 20f52ceba286f128706080fc3e98980e490e37f427b7f571d5d997f962c979f2
+Section: Tweaks
+Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
+ 1.2 去除充电图标，解决 1.1 中 ⚡️ 图标在下拉/收起控制中心时的闪烁问题；如需保留充电图标请降级至 1.1
+Author: yaowell
+Name: CellBell
+
+Package: com.yaowell.cellbell
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: yaowell
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.yaowell.cellbell_1.2_iphoneos-arm64e.deb
+Size: 5856
+MD5sum: b6af008e1ebe615099fbd7dec72d8e73
+SHA1: c4b939149b28aa0159fdf0027f0a5cd05a03864b
+SHA256: 50417f91c978119cadb2a29fb55ea7ad742cbf5e6c6505277ab1b78f2df5dd0d
+Section: Tweaks
+Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
+ 1.2 去除充电图标，解决 1.1 中 ⚡️ 图标在下拉/收起控制中心时的闪烁问题；如需保留充电图标请降级至 1.1
+Author: yaowell
+Name: CellBell
+
 Package: com.yaowell.cowbellx
 Version: 1.0.0
 Architecture: iphoneos-arm64
