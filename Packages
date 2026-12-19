@@ -1,23 +1,5 @@
 Package: cn.yttxcs.bidl
 Version: 1.1.1
-Architecture: iphoneos-arm64
-Maintainer: 他是个疯子 <409774743@qq.com>
-Installed-Size: 19549
-Depends: mobilesubstrate, firmware (>= 5.0)
-Filename: ./debs/BiliDownloader「哔哩哔哩视频导出」.1.1.1.deb
-Size: 6335396
-MD5sum: 957bc40a8d04b6d48106fb724c3b4ff4
-SHA1: c104ef9ec605245b9a2281c56ff490d2884dccc1
-SHA256: 6e728760694573e38fc1d74f280c4859a38878e943cefeedf3e6d450e9c59ca9
-Section: 插件
-Description: 在bilibili应用程序上下载并导出任何视频。
-Author: LNSSPsd  <409774743@qq.com>
-Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
-Name: BiliDownloader「哔哩哔哩视频导出」
-Sponsor: 幺筒源<409774743@qq.com>
-
-Package: cn.yttxcs.bidl
-Version: 1.1.1
 Architecture: iphoneos-arm
 Maintainer: 他是个疯子 <409774743@qq.com>
 Installed-Size: 19549
@@ -27,6 +9,24 @@ Size: 6434316
 MD5sum: 357dee4d99c3de989e1a9e50d621b1dd
 SHA1: c3ed1e300de449b78ef807c27169472b5117caa8
 SHA256: bb6835a399a87d45d8b8540f6d80eaa8aee0452d4bff35b7f201bfc32c1b35b9
+Section: 插件
+Description: 在bilibili应用程序上下载并导出任何视频。
+Author: LNSSPsd  <409774743@qq.com>
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Name: BiliDownloader「哔哩哔哩视频导出」
+Sponsor: 幺筒源<409774743@qq.com>
+
+Package: cn.yttxcs.bidl
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: 他是个疯子 <409774743@qq.com>
+Installed-Size: 19549
+Depends: mobilesubstrate, firmware (>= 5.0)
+Filename: ./debs/BiliDownloader「哔哩哔哩视频导出」.1.1.1.deb
+Size: 6335396
+MD5sum: 957bc40a8d04b6d48106fb724c3b4ff4
+SHA1: c104ef9ec605245b9a2281c56ff490d2884dccc1
+SHA256: 6e728760694573e38fc1d74f280c4859a38878e943cefeedf3e6d450e9c59ca9
 Section: 插件
 Description: 在bilibili应用程序上下载并导出任何视频。
 Author: LNSSPsd  <409774743@qq.com>
@@ -71,6 +71,23 @@ Name: UICN
 
 Package: com.777qwq.uicn
 Version: 0.9.0
+Architecture: iphoneos-arm64
+Maintainer: 777qwq
+Installed-Size: 1008
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.777qwq.uicn_0.9.0_iphoneos-arm64.deb
+Size: 161660
+MD5sum: 4cadc77ccbe6b07e53c2123fec0e4495
+SHA1: 3fd02e9b0055e35cf53760930ab3c11eae7d6194
+SHA256: ac7f3e816904674d2b65ce230501ec8e6db3f28d8154c698fba0da6c0d374a72
+Section: Localization
+Description: 通用界面汉化助手：按应用分域存词条，应用列表自选注入，采集未覆盖文案并一键汉化；不预置任何词表。
+Tag: purpose::extension, compatible_min::ios15.0
+Author: 777qwq
+Name: UICN 汉化助手
+
+Package: com.777qwq.uicn
+Version: 0.9.0
 Architecture: iphoneos-arm64e
 Maintainer: 777qwq
 Installed-Size: 1008
@@ -87,22 +104,21 @@ Tag: purpose::extension, compatible_min::ios15.0
 Author: 777qwq
 Name: UICN 汉化助手
 
-Package: com.777qwq.uicn
-Version: 0.9.0
-Architecture: iphoneos-arm64
-Maintainer: 777qwq
-Installed-Size: 1008
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: ./debs/com.777qwq.uicn_0.9.0_iphoneos-arm64.deb
-Size: 161660
-MD5sum: 4cadc77ccbe6b07e53c2123fec0e4495
-SHA1: 3fd02e9b0055e35cf53760930ab3c11eae7d6194
-SHA256: ac7f3e816904674d2b65ce230501ec8e6db3f28d8154c698fba0da6c0d374a72
-Section: Localization
-Description: 通用界面汉化助手：按应用分域存词条，应用列表自选注入，采集未覆盖文案并一键汉化；不预置任何词表。
-Tag: purpose::extension, compatible_min::ios15.0
-Author: 777qwq
-Name: UICN 汉化助手
+Package: com.82flex.singlevpn
+Version: 2.1-3
+Architecture: iphoneos-arm64e
+Maintainer: 82Flex <82flex@gmail.com>
+Installed-Size: 420
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: ./debs/com.82flex.singlevpn_2.1-3_iphoneos-arm64e.deb
+Size: 35576
+MD5sum: 8e51ca39c9ed7f775a284e8ac8592355
+SHA1: d559cf050d018b3b8573c178b8a99053546cef23
+SHA256: c26513ebd501c0b1b8c9210b4a9885f2e93f31966a296746e6e702d9a072e353
+Section: Tweaks
+Description: Combine VPN state and wireless state into one icon.
+Author: 82Flex <82flex@gmail.com>
+Name: Single VPN
 
 Package: com.82flex.singlevpn
 Version: 2.1-3
@@ -115,22 +131,6 @@ Size: 35610
 MD5sum: bbdeac2bef7a996c76d650df6b4c652a
 SHA1: f694d482b5e0f2a82780238d23771faa8c437ca2
 SHA256: 8e526dd00c0397818deb61f51df87c7ab50c35790060f24ecff4542fb1ad7e81
-Section: Tweaks
-Description: Combine VPN state and wireless state into one icon.
-Author: 82Flex <82flex@gmail.com>
-Name: Single VPN
-
-Package: com.82flex.singlevpn
-Version: 2.1-3
-Architecture: iphoneos-arm64e
-Maintainer: 82Flex <82flex@gmail.com>
-Installed-Size: 420
-Depends: firmware (>= 14.0), mobilesubstrate
-Filename: ./debs/com.82flex.singlevpn_2.1-3_iphoneos-arm64e.deb
-Size: 35576
-MD5sum: 8e51ca39c9ed7f775a284e8ac8592355
-SHA1: d559cf050d018b3b8573c178b8a99053546cef23
-SHA256: c26513ebd501c0b1b8c9210b4a9885f2e93f31966a296746e6e702d9a072e353
 Section: Tweaks
 Description: Combine VPN state and wireless state into one icon.
 Author: 82Flex <82flex@gmail.com>
@@ -190,25 +190,6 @@ Name: WiCellSwitcher
 
 Package: com.cydiabc.ctpjcrack
 Version: 0.1.1
-Architecture: iphoneos-arm
-Maintainer: Ai-小苹果
-Depends: mobilesubstrate
-Filename: ./debs/长图拼接增强插件.0.1.1有根.deb
-Size: 6900
-MD5sum: 04aadb4c82452f4ef6e1816bbdec8377
-SHA1: 37cc5f76bd987e73fe2840e8ff1771a82318203c
-SHA256: 9fefbff188ddb7b110163a6c519b382faa9b93448f08751b7101cca9874c7401
-Section: 插件
-Description: 长图拼接开启高级版权限
-A12: 1
-Author: Netskao
-Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
-Icon2: 1.png
-Name: 长图拼接增强插件
-Sponsor: Ai-小苹果
-
-Package: com.cydiabc.ctpjcrack
-Version: 0.1.1
 Architecture: iphoneos-arm64
 Maintainer: Ai-小苹果
 Depends: mobilesubstrate
@@ -226,21 +207,24 @@ Icon2: 1.png
 Name: 长图拼接增强插件
 Sponsor: Ai-小苹果
 
-Package: com.dvntm.silentnotifs
-Version: 0.0.4
-Architecture: iphoneos-arm64e
-Maintainer: dvntm
-Installed-Size: 168
-Depends: firmware (>= 14.0)
-Filename: ./debs/com.dvntm.silentnotifs_0.0.4_iphoneos-arm64e.deb
-Size: 3480
-MD5sum: 3dae13ae0449e20e1e6273208571362d
-SHA1: 31e17ace9091896fb930e71625c86df7796058dc
-SHA256: 3572f7fa5eee139735a4efec4bfb336a6708f013d5420e3914f5045691ea714d
-Section: Tweaks
-Description: Keep notifications silent while media or other app audio is playing
-Author: dvntm
-Name: SilentNotifs
+Package: com.cydiabc.ctpjcrack
+Version: 0.1.1
+Architecture: iphoneos-arm
+Maintainer: Ai-小苹果
+Depends: mobilesubstrate
+Filename: ./debs/长图拼接增强插件.0.1.1有根.deb
+Size: 6900
+MD5sum: 04aadb4c82452f4ef6e1816bbdec8377
+SHA1: 37cc5f76bd987e73fe2840e8ff1771a82318203c
+SHA256: 9fefbff188ddb7b110163a6c519b382faa9b93448f08751b7101cca9874c7401
+Section: 插件
+Description: 长图拼接开启高级版权限
+A12: 1
+Author: Netskao
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+Icon2: 1.png
+Name: 长图拼接增强插件
+Sponsor: Ai-小苹果
 
 Package: com.dvntm.silentnotifs
 Version: 0.0.4
@@ -253,6 +237,22 @@ Size: 3550
 MD5sum: 6b11887d58779c99e14d227b7b2b00df
 SHA1: 09e58f9084dc24dc74e13215a5cf0c54a9497127
 SHA256: 91b4d02d41c36139af2e9bf320eb290f409c73371e792557bce957f0ea014984
+Section: Tweaks
+Description: Keep notifications silent while media or other app audio is playing
+Author: dvntm
+Name: SilentNotifs
+
+Package: com.dvntm.silentnotifs
+Version: 0.0.4
+Architecture: iphoneos-arm64e
+Maintainer: dvntm
+Installed-Size: 168
+Depends: firmware (>= 14.0)
+Filename: ./debs/com.dvntm.silentnotifs_0.0.4_iphoneos-arm64e.deb
+Size: 3480
+MD5sum: 3dae13ae0449e20e1e6273208571362d
+SHA1: 31e17ace9091896fb930e71625c86df7796058dc
+SHA256: 3572f7fa5eee139735a4efec4bfb336a6708f013d5420e3914f5045691ea714d
 Section: Tweaks
 Description: Keep notifications silent while media or other app audio is playing
 Author: dvntm
@@ -349,22 +349,6 @@ Sileodepiction: https://repo.lenglengyu.top/packageInfo/vmoonprosileo
 
 Package: com.saihgupr.remotecompanioncn
 Version: 470
-Architecture: iphoneos-arm64e
-Maintainer: 777qwq
-Installed-Size: 1308
-Depends: mobilesubstrate
-Filename: ./debs/com.saihgupr.remotecompanioncn_470_iphoneos-arm64e-roothide.deb
-Size: 180082
-MD5sum: 433543dd92140a1ef365e98e1d29af6c
-SHA1: cf201139dea623519cff7551bd1e95a2180895af
-SHA256: 23ef4547220f63c6deaac821d4cfee1112b46ffeb3d27a4cc8d3ea8fbdb36acc
-Section: Localization
-Description: RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。
-Author: 777qwq yaowell
-Name: RemoteCompanion CN (Externalized)
-
-Package: com.saihgupr.remotecompanioncn
-Version: 470
 Architecture: iphoneos-arm64
 Maintainer: 777qwq
 Installed-Size: 1308
@@ -379,21 +363,21 @@ Description: RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条
 Author: 777qwq yaowell
 Name: RemoteCompanion CN (Externalized)
 
-Package: com.yaowell.alarmvibrate
-Version: 1.0
+Package: com.saihgupr.remotecompanioncn
+Version: 470
 Architecture: iphoneos-arm64e
-Maintainer: yaowell
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
-Filename: ./debs/com.yaowell.alarmvibrate_1.0_iphoneos-arm64e.deb
-Size: 3172
-MD5sum: 634639d41530bd8b498f643ffa322523
-SHA1: 119b102ef6924ff12e3c1b3bbbc0772a58613582
-SHA256: 5be3a9c76e27f070f375f621b5d694f5a61418abcf728e94a8a3602860ef7055
-Section: Tweaks
-Description: 震动关闭时 闹钟仍保持正常震动Keeps the native Clock alarm vibration working when system vibration is disabled.
-Author: yaowell
-Name: AlarmVibrate
+Maintainer: 777qwq
+Installed-Size: 1308
+Depends: mobilesubstrate
+Filename: ./debs/com.saihgupr.remotecompanioncn_470_iphoneos-arm64e-roothide.deb
+Size: 180082
+MD5sum: 433543dd92140a1ef365e98e1d29af6c
+SHA1: cf201139dea623519cff7551bd1e95a2180895af
+SHA256: 23ef4547220f63c6deaac821d4cfee1112b46ffeb3d27a4cc8d3ea8fbdb36acc
+Section: Localization
+Description: RemoteCompanion 4.7.0 外挂汉化：2048 条精确映射 + 203 条动态正则 + 4.7.0 Web UI 中文版。运行时注入翻译，不改动原包文件。
+Author: 777qwq yaowell
+Name: RemoteCompanion CN (Externalized)
 
 Package: com.yaowell.alarmvibrate
 Version: 1.0
@@ -406,6 +390,22 @@ Size: 3230
 MD5sum: 0b485228bf91d5592b6729b3ff5682af
 SHA1: 66a8b6dd45af47048cfef27c027987e54f574c7a
 SHA256: eae593da77f71aa7adae50b378568694baa1188f39f90f62ae803b8579547407
+Section: Tweaks
+Description: 震动关闭时 闹钟仍保持正常震动Keeps the native Clock alarm vibration working when system vibration is disabled.
+Author: yaowell
+Name: AlarmVibrate
+
+Package: com.yaowell.alarmvibrate
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: yaowell
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/com.yaowell.alarmvibrate_1.0_iphoneos-arm64e.deb
+Size: 3172
+MD5sum: 634639d41530bd8b498f643ffa322523
+SHA1: 119b102ef6924ff12e3c1b3bbbc0772a58613582
+SHA256: 5be3a9c76e27f070f375f621b5d694f5a61418abcf728e94a8a3602860ef7055
 Section: Tweaks
 Description: 震动关闭时 闹钟仍保持正常震动Keeps the native Clock alarm vibration working when system vibration is disabled.
 Author: yaowell
@@ -477,22 +477,6 @@ Name: BatteryMirror Lite
 
 Package: com.yaowell.cellbell
 Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: yaowell
-Installed-Size: 168
-Depends: mobilesubstrate
-Filename: ./debs/com.yaowell.cellbell_1.0_iphoneos-arm64e.deb
-Size: 6036
-MD5sum: de21ef5aaae853be4a593d5ae97da2a7
-SHA1: d2e58e920bb875865b7f546cd5ba8c6b0f1ca5e5
-SHA256: 5aa11d4e0bb88f6fa29418b70f3ba2845ed08915b1672c2d962009a1ac6839f9
-Section: Tweaks
-Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
-Author: yaowell
-Name: CellBell
-
-Package: com.yaowell.cellbell
-Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: yaowell
 Installed-Size: 168
@@ -502,6 +486,22 @@ Size: 6098
 MD5sum: 80849febd557834f913578a6f78aa754
 SHA1: a863b4b618542ea23a6f2a184bf6ea803743f350
 SHA256: b3def80ad604995f2a05960e10e95c4e0d539f2ab2b08915855d8b9ca3968479
+Section: Tweaks
+Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
+Author: yaowell
+Name: CellBell
+
+Package: com.yaowell.cellbell
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: yaowell
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.yaowell.cellbell_1.0_iphoneos-arm64e.deb
+Size: 6036
+MD5sum: de21ef5aaae853be4a593d5ae97da2a7
+SHA1: d2e58e920bb875865b7f546cd5ba8c6b0f1ca5e5
+SHA256: 5aa11d4e0bb88f6fa29418b70f3ba2845ed08915b1672c2d962009a1ac6839f9
 Section: Tweaks
 Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
 Author: yaowell
@@ -541,23 +541,6 @@ Name: CellBell
 
 Package: com.yaowell.cellbell
 Version: 1.2
-Architecture: iphoneos-arm64
-Maintainer: yaowell
-Installed-Size: 168
-Depends: mobilesubstrate
-Filename: ./debs/com.yaowell.cellbell_1.2_iphoneos-arm64.deb
-Size: 5914
-MD5sum: e323a7acea658ba860da5ebc62dc6441
-SHA1: 70c44825e76267dae6aeb85bfbcd56ba1c527e8c
-SHA256: 20f52ceba286f128706080fc3e98980e490e37f427b7f571d5d997f962c979f2
-Section: Tweaks
-Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
- 1.2 去除充电图标，解决 1.1 中 ⚡️ 图标在下拉/收起控制中心时的闪烁问题；如需保留充电图标请降级至 1.1
-Author: yaowell
-Name: CellBell
-
-Package: com.yaowell.cellbell
-Version: 1.2
 Architecture: iphoneos-arm64e
 Maintainer: yaowell
 Installed-Size: 168
@@ -567,6 +550,23 @@ Size: 5856
 MD5sum: b6af008e1ebe615099fbd7dec72d8e73
 SHA1: c4b939149b28aa0159fdf0027f0a5cd05a03864b
 SHA256: 50417f91c978119cadb2a29fb55ea7ad742cbf5e6c6505277ab1b78f2df5dd0d
+Section: Tweaks
+Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
+ 1.2 去除充电图标，解决 1.1 中 ⚡️ 图标在下拉/收起控制中心时的闪烁问题；如需保留充电图标请降级至 1.1
+Author: yaowell
+Name: CellBell
+
+Package: com.yaowell.cellbell
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: yaowell
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.yaowell.cellbell_1.2_iphoneos-arm64.deb
+Size: 5914
+MD5sum: e323a7acea658ba860da5ebc62dc6441
+SHA1: 70c44825e76267dae6aeb85bfbcd56ba1c527e8c
+SHA256: 20f52ceba286f128706080fc3e98980e490e37f427b7f571d5d997f962c979f2
 Section: Tweaks
 Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
  1.2 去除充电图标，解决 1.1 中 ⚡️ 图标在下拉/收起控制中心时的闪烁问题；如需保留充电图标请降级至 1.1
@@ -639,22 +639,6 @@ Name: DND Haptics
 
 Package: com.yaowell.hideavcontrols
 Version: 1.1
-Architecture: iphoneos-arm64e
-Maintainer: yaowell
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
-Filename: ./debs/com.yaowell.hideavcontrols_1.1_iphoneos-arm64e.deb
-Size: 4682
-MD5sum: 7533f8f64f4b9b632078c5ff7eb405d7
-SHA1: 237380c34fc2fb1922acbea8cfaef3fd4f10c418
-SHA256: 19200b6c5860b0338fca1e927923d5467bbce750db2c1633a33f581b52e0d5bd
-Section: Tweaks
-Description: 隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center
-Author: yaowell
-Name: HideAVControls
-
-Package: com.yaowell.hideavcontrols
-Version: 1.1
 Architecture: iphoneos-arm64
 Maintainer: yaowell
 Installed-Size: 168
@@ -664,6 +648,22 @@ Size: 4734
 MD5sum: 2068410ccc205a7e26daf365d8952836
 SHA1: fc7a8750cbd6a5ef8772a8768fda67cc294b1e48
 SHA256: 667324b53bc18572709aa9c6df9702ac5d6be91a9193130d4147b104bb1ba2be
+Section: Tweaks
+Description: 隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center
+Author: yaowell
+Name: HideAVControls
+
+Package: com.yaowell.hideavcontrols
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: yaowell
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: ./debs/com.yaowell.hideavcontrols_1.1_iphoneos-arm64e.deb
+Size: 4682
+MD5sum: 7533f8f64f4b9b632078c5ff7eb405d7
+SHA1: 237380c34fc2fb1922acbea8cfaef3fd4f10c418
+SHA256: 19200b6c5860b0338fca1e927923d5467bbce750db2c1633a33f581b52e0d5bd
 Section: Tweaks
 Description: 隐藏控制中心顶部的麦克风模式与视频效果模块 / Hide Microphone Mode and Video Effects in Control Center
 Author: yaowell
@@ -698,6 +698,42 @@ SHA1: ba6d471bd9fc5549d26af2f8c9d115d1181985d4
 SHA256: 5344b8b403f98a70490ed19a0f43ea5bbdd338e3046c30f05a234df4415ce64c
 Section: Tweaks
 Description: 为 K2gecamen 提供拍照/录像/录音命令控制（免 notifyutil，补全拍照入口），可配合手势插件、快捷指令、终端脚本等使用。命令：k2 photo（拍照）、k2 video（开/关录像）、k2 audio（开/关录音）
+Author: yaowell
+Name: K2gecamen Control
+
+Package: com.yaowell.k2gecamencontrol
+Version: 0.2
+Architecture: iphoneos-arm64e
+Maintainer: yaowell
+Installed-Size: 332
+Depends: mobilesubstrate
+Filename: ./debs/com.yaowell.k2gecamencontrol_0.2_iphoneos-arm64e.deb
+Size: 7812
+MD5sum: ff8d15a82db3914b4bc38f21fb7adda2
+SHA1: f874abe72863c26f6af68e03cf92e3438ed99186
+SHA256: 48ccfd8bd96f125ce2988ee444aadb3bc532ff9f990f0bb47d431f85dcb13108
+Section: Tweaks
+Description: 为 K2gecamen 提供拍照/录像/录音控制，免 notifyutil，补全原生拍照入口，可配合手势插件、快捷指令、终端脚本等使用。
+ 终端命令：k2 photo（拍照）、k2 video（开/关录像）、k2 audio（开/关录音）
+ URL Scheme：k2://photo、k2://video、k2://audio（录像/录音同一条地址切换开/关）
+Author: yaowell
+Name: K2gecamen Control
+
+Package: com.yaowell.k2gecamencontrol
+Version: 0.2
+Architecture: iphoneos-arm64
+Maintainer: yaowell
+Installed-Size: 332
+Depends: mobilesubstrate
+Filename: ./debs/com.yaowell.k2gecamencontrol_0.2_iphoneos-arm64.deb
+Size: 7882
+MD5sum: 3b8124de7065c0ee7b27f3bbd9760d73
+SHA1: ed585fca6f93b7be7ae5b24730de19f5cd2b5a82
+SHA256: 540b8ef8845c8e42044977c7b0a4aefc30c1fa6021d47e6991ec1a67cabf8702
+Section: Tweaks
+Description: 为 K2gecamen 提供拍照/录像/录音控制，免 notifyutil，补全原生拍照入口，可配合手势插件、快捷指令、终端脚本等使用。
+ 终端命令：k2 photo（拍照）、k2 video（开/关录像）、k2 audio（开/关录音）
+ URL Scheme：k2://photo、k2://video、k2://audio（录像/录音同一条地址切换开/关）
 Author: yaowell
 Name: K2gecamen Control
 
@@ -749,25 +785,6 @@ Name: Neteasemusic- 网易云VIP
 
 Package: xyz.cypwn.k2gecamen
 Version: 1.1.3k
-Architecture: iphoneos-arm64
-Maintainer: CyPwn
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
-Conflicts: com.m4fn3.k2gecamen
-Filename: ./debs/xyz.cypwn.k2gecamen_1.1.3k_iphoneos-arm64.deb
-Size: 4979176
-MD5sum: ea99b65a1c21ad1d01fd54a83faac809
-SHA1: 112c6240f66c42a207643e4860d55b5976171b34
-SHA256: 6a1b26ad1e9560700237e027a55ac2db9ada5e52ee3283c641a2e9b8fe69bafb
-Section: Tweaks
-Description: Capture moments with photos, videos, and audio in the background with ease.
-Author: mafu
-Depiction: https://repo.cypwn.xyz/depiction/3727
-Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
-Name: K2gecamen
-Sileodepiction: https://repo.cypwn.xyz/sileo_depiction/3727
-
-Package: xyz.cypwn.k2gecamen
-Version: 1.1.3k
 Architecture: iphoneos-arm64e
 Maintainer: CyPwn
 Pre-Depends: rootless-compat(>= 0.9)
@@ -778,6 +795,25 @@ Size: 10028100
 MD5sum: 48ec5f7f9a4ce1d8beafff36e7590640
 SHA1: 01118960740205ea82fe2193442d8289cb5e345d
 SHA256: beaf8ef24242f150b05c0f67f93bdf92d600081c7a7b9311e3a75f8e73a0c920
+Section: Tweaks
+Description: Capture moments with photos, videos, and audio in the background with ease.
+Author: mafu
+Depiction: https://repo.cypwn.xyz/depiction/3727
+Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
+Name: K2gecamen
+Sileodepiction: https://repo.cypwn.xyz/sileo_depiction/3727
+
+Package: xyz.cypwn.k2gecamen
+Version: 1.1.3k
+Architecture: iphoneos-arm64
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Conflicts: com.m4fn3.k2gecamen
+Filename: ./debs/xyz.cypwn.k2gecamen_1.1.3k_iphoneos-arm64.deb
+Size: 4979176
+MD5sum: ea99b65a1c21ad1d01fd54a83faac809
+SHA1: 112c6240f66c42a207643e4860d55b5976171b34
+SHA256: 6a1b26ad1e9560700237e027a55ac2db9ada5e52ee3283c641a2e9b8fe69bafb
 Section: Tweaks
 Description: Capture moments with photos, videos, and audio in the background with ease.
 Author: mafu
