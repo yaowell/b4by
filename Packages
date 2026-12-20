@@ -822,3 +822,21 @@ Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
 Name: K2gecamen
 Sileodepiction: https://repo.cypwn.xyz/sileo_depiction/3727
 
+Package: xyz.cypwn.sneakycam
+Version: 2.2.2
+Architecture: iphoneos-arm64
+Maintainer: CyPwn
+Depends: mobilesubstrate, preferenceloader, cy+cpu.arm64v8 | oldabi-xina | oldabi
+Filename: ./debs/xyz.cypwn.sneakycam_2.2.2_iphoneos-arm64 2.deb
+Size: 106676
+MD5sum: 6b8a9d946787c552c22450c2111828e3
+SHA1: 73b600bfe5478a8cc6c6dc41188a493f5f0197fb
+SHA256: 3b1c10b071e6c94a05f8fd1a5922571dfded0195c2cebe2b35ca9bfc84cbf16d
+Section: Tweaks
+Description: Discretely take a photo or record a video from anywhere, even with your screen off.
+Author: Spark
+Depiction: https://repo.cypwn.xyz/depiction/2450
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/sneakycam.png
+Name: SneakyCam
+Sileodepiction: https://repo.cypwn.xyz/sileo_depiction/2450
+
